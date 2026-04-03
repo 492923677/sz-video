@@ -1,0 +1,62 @@
+# dependencies
+/node_modules
+/web/node_modules
+
+# build outputs
+/web/dist
+/server/bin
+/server/dist
+/coverage
+
+# caches and generated files
+*.tsbuildinfo
+/web/node_modules/.vite-temp
+
+# databases
+*.db
+*.db-journal
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# environment files
+.env*
+!.env.example
+!/server/.env.example
+!/web/.env.example
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+*.log
+logs/
+
+# deployment and local tooling
+*.pem
+*.pid
+*.seed
+
+# archives
+*.zip
+*.tar
+*.gz
+*.tgz
+*.7z
+*.rar
+
+# OS / editors
+.DS_Store
+Thumbs.db
+Desktop.ini
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# misc temp files
+*.tmp
+*.temp
+*.swp
+*.swo
